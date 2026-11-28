@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — MONEVER ENTERPRISES</title>
+<meta name="description" content="Contact MONEVER ENTERPRISES — email moneverenterprises8@gmail.com or call +254 777 433 537. Based in Kenya.">
+<meta name="theme-color" content="#0b1220">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  document.documentElement.classList.add('js');
+  tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] } } } };
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  section[id]{scroll-margin-top:6rem}
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  html.js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  html.js [data-reveal].in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){html.js [data-reveal]{opacity:1;transform:none;transition:none}}
+  .nav-scrolled{box-shadow:0 10px 30px rgba(2,6,23,.07)}
+  .field{width:100%;border-radius:.75rem;border:1px solid #e2e8f0;background:#fff;padding:.7rem .9rem;font-size:.9rem;color:#0f172a;transition:border-color .15s,box-shadow .15s}
+  .field::placeholder{color:#94a3b8}
+  .field:focus{outline:none;border-color:#6366f1;box-shadow:0 0 0 4px rgba(99,102,241,.12)}
+  details>summary{list-style:none;cursor:pointer}
+  details>summary::-webkit-details-marker{display:none}
+  details[open] .chev{transform:rotate(180deg)}
+</style>
+</head>
+<body class="bg-white font-sans text-slate-900">
+
+<!-- NAV -->
+<header id="nav" class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur-xl transition-shadow">
+  <div class="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-4 px-6">
+    <a href="index.html" class="flex items-center gap-3">
+      <span class="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-500 text-base font-extrabold text-white shadow-lg shadow-indigo-600/25">M</span>
+      <span class="leading-tight">
+        <span class="block text-[13px] font-extrabold tracking-[0.14em]">MONEVER</span>
+        <span class="block text-[10px] font-semibold tracking-[0.22em] text-slate-400">ENTERPRISES</span>
+      </span>
+    </a>
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Main">
+      <a href="index.html" class="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Home</a>
+      <a href="about.html" class="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">About</a>
+      <a href="contact.html" aria-current="page" class="rounded-lg bg-slate-100 px-3.5 py-2 text-sm font-semibold text-slate-900">Contact</a>
+      <a href="privacy.html" class="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Privacy</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="mailto:moneverenterprises8@gmail.com" class="hidden rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-800 sm:inline-flex">Email us</a>
+      <button id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" class="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-slate-700 transition hover:bg-slate-50 lg:hidden">
+        <span class="sr-only">Toggle menu</span>
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white lg:hidden">
+    <nav class="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-3" aria-label="Mobile">
+      <a href="index.html" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50">Home</a>
+      <a href="about.html" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50">About</a>
+      <a href="contact.html" class="rounded-lg bg-slate-100 px-3 py-2.5 text-sm font-semibold text-slate-900">Contact</a>
+      <a href="privacy.html" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="border-b border-slate-200 bg-slate-50">
+  <div class="mx-auto max-w-7xl px-6 py-16 sm:py-20 lg:py-24">
+    <div class="max-w-2xl" data-reveal>
+      <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[11px] font-medium text-slate-600">
+        <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+        We reply to every message
+      </div>
+      <h1 class="mt-6 text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl">Let's talk.</h1>
+      <p class="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">
+        App support, privacy requests, bug reports or business enquiries — email or call us directly, or use the
+        form below. We're based in Kenya.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT + FORM -->
+<section id="contact" class="py-16 lg:py-20">
+  <div class="mx-auto max-w-7xl px-6">
+    <div class="grid gap-10 lg:grid-cols-12 lg:gap-14">
+
+      <!-- LEFT: CONTACT DETAILS -->
+      <div class="lg:col-span-5" data-reveal>
+
+        <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-indigo-600">Contact us</p>
+        <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">MONEVER ENTERPRISES</h2>
+
+        <div class="mt-8 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+
+          <!-- Email -->
+          <a href="mailto:moneverenterprises8@gmail.com" class="group flex items-start gap-4 p-5 transition hover:bg-slate-50">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-indigo-50 text-indigo-600 transition group-hover:bg-indigo-100">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 7 7.5 5.5L19.5 7"/>
+              </svg>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500">Email</span>
+              <span class="mt-1 block break-all text-[15px] font-semibold text-slate-900 group-hover:text-indigo-700">moneverenterprises8@gmail.com</span>
+              <span class="mt-1 block text-xs text-slate-500">Best for support, privacy requests and detailed reports.</span>
+            </span>
+          </a>
+
+          <!-- Phone -->
+          <a href="tel:+254777433537" class="group flex items-start gap-4 p-5 transition hover:bg-slate-50">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-indigo-50 text-indigo-600 transition group-hover:bg-indigo-100">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5.5 4h2.2l1.4 3.9-1.7 1.3a12 12 0 0 0 5.4 5.4l1.3-1.7L18 14.3v2.2A2.5 2.5 0 0 1 15.5 19C9.7 18.6 5.4 14.3 5 8.5A2.5 2.5 0 0 1 5.5 4z"/>
+              </svg>
+            </span>
+            <span>
+              <span class="block text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500">Phone</span>
+              <span class="mt-1 block text-[15px] font-semibold text-slate-900 group-hover:text-indigo-700">+254 777 433 537</span>
+              <span class="mt-1 block text-xs text-slate-500">Tap to call on mobile. Mon–Fri, 9:00–17:00 EAT.</span>
+            </span>
+          </a>
+
+          <!-- Location -->
+          <div class="flex items-start gap-4 p-5">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-indigo-50 text-indigo-600">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/>
+                <circle cx="12" cy="10" r="2.6"/>
+              </svg>
+            </span>
+            <span>
+              <span class="block text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500">Location</span>
+              <span class="mt-1 block text-[15px] font-semibold text-slate-900">Kenya</span>
+              <span class="mt-1 block text-xs text-slate-500">We operate remotely and publish globally via Google Play.</span>
+            </span>
+          </div>
+
+        </div>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="mailto:moneverenterprises8@gmail.com?subject=Enquiry%20from%20your%20website"
+             class="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
+            Email us
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a href="tel:+254777433537"
+             class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">
+            <svg class="h-4 w-4 text-indigo-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5.5 4h2.2l1.4 3.9-1.7 1.3a12 12 0 0 0 5.4 5.4l1.3-1.7L18 14.3v2.2A2.5 2.5 0 0 1 15.5 19C9.7 18.6 5.4 14.3 5 8.5A2.5 2.5 0 0 1 5.5 4z"/></svg>
+            Call us
+          </a>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: FORM -->
+      <div class="lg:col-span-7" data-reveal>
+        <div class="rounded-2xl border border-slate-200 bg-white p-7 shadow-xl shadow-slate-900/5 sm:p-9">
+
+          <h3 class="text-lg font-bold text-slate-900">Send a message</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+            This opens your email app with everything filled in, addressed to
+            <span class="font-semibold text-slate-900">moneverenterprises8@gmail.com</span>.
+          </p>
+
+          <form id="contactForm" novalidate class="mt-6">
+            <div class="grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="name" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Your name</label>
+                <input id="name" name="name" type="text" required autocomplete="name" placeholder="Jane Doe" class="field">
+              </div>
+              <div>
+                <label for="email" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Your email</label>
+                <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" class="field">
+              </div>
+            </div>
+
+            <div class="mt-5">
+              <label for="topic" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">What is this about?</label>
+              <select id="topic" name="topic" class="field">
+                <option>App support</option>
+                <option>Privacy request</option>
+                <option>Bug report</option>
+                <option>Business enquiry</option>
+                <option>Something else</option>
+              </select>
+            </div>
+
+            <div class="mt-5">
+              <label for="message" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Message</label>
+              <textarea id="message" name="message" rows="6" required placeholder="Tell us what's going on…" class="field resize-y"></textarea>
+            </div>
+
+            <div class="mt-5 flex items-start gap-3">
+              <input id="consent" name="consent" type="checkbox" required class="mt-0.5 h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500">
+              <label for="consent" class="text-sm leading-relaxed text-slate-600">
+                I agree that my message and email address may be used to respond to this enquiry, as described in the
+                <a href="privacy.html" class="font-semibold text-indigo-600 underline decoration-indigo-200 underline-offset-2 hover:decoration-indigo-500">Privacy Policy</a>.
+              </label>
+            </div>
+
+            <button type="submit" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-slate-800 sm:w-auto">
+              Open email draft
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </form>
+
+          <!-- Success / fallback -->
+          <div id="formSuccess" class="hidden">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-emerald-50 text-emerald-600">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7"/></svg>
+            </div>
+            <h4 class="mt-4 text-lg font-bold text-slate-900">Your email draft is ready</h4>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              If your email app didn't open, write to us directly at
+              <a href="mailto:moneverenterprises8@gmail.com" class="font-semibold text-indigo-600 underline decoration-indigo-200 underline-offset-2 hover:decoration-indigo-500">moneverenterprises8@gmail.com</a>
+              or call <a href="tel:+254777433537" class="font-semibold text-indigo-600 underline decoration-indigo-200 underline-offset-2 hover:decoration-indigo-500">+254 777 433 537</a>.
+            </p>
+            <button type="button" id="resetForm" class="mt-5 rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">
+              Write another message
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="border-y border-slate-200 bg-slate-50 py-16 lg:py-24">
+  <div class="mx-auto max-w-3xl px-6">
+    <div class="text-center" data-reveal>
+      <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-indigo-600">FAQ</p>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Common questions</h2>
+    </div>
+
+    <div class="mt-10 divide-y divide-slate-200 border-y border-slate-200" data-reveal>
+
+      <details class="group py-5">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base font-semibold text-slate-900">How long does a support reply take?</span>
+          <svg class="chev h-4 w-4 shrink-0 text-slate-400 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600">Most messages get a reply within two working days. Complex bug reports that need reproduction may take a little longer — we'll confirm we've received it either way.</p>
+      </details>
+
+      <details class="group py-5">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base font-semibold text-slate-900">How do I request deletion of my data?</span>
+          <svg class="chev h-4 w-4 shrink-0 text-slate-400 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600">Email <a href="mailto:moneverenterprises8@gmail.com?subject=Data%20deletion%20request" class="font-semibold text-indigo-600 underline decoration-indigo-200 underline-offset-2 hover:decoration-indigo-500">moneverenterprises8@gmail.com</a> and tell us which app it relates to. We may ask a follow-up question to verify the request before acting on it.</p>
+      </details>
+
+      <details class="group py-5">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base font-semibold text-slate-900">Which third-party services do your apps use?</span>
+          <svg class="chev h-4 w-4 shrink-0 text-slate-400 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600">Not every app uses every provider. The full list — Google Play Services, Facebook (Meta), OneSignal, AppLovin and Pangle — along with what each is used for, is in <a href="privacy.html#third-parties" class="font-semibold text-indigo-600 underline decoration-indigo-200 underline-offset-2 hover:decoration-indigo-500">Section 11 of our Privacy Policy</a>.</p>
+      </details>
+
+      <details class="group py-5">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base font-semibold text-slate-900">Do you offer refunds for in-app purchases?</span>
+          <svg class="chev h-4 w-4 shrink-0 text-slate-400 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600">Purchases are processed by Google Play, so refunds are handled under Google's refund policy. If something went wrong on our side, email support and we'll help you sort it out.</p>
+      </details>
+
+      <details class="group py-5">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base font-semibold text-slate-900">Can I suggest a feature or a new app?</span>
+          <svg class="chev h-4 w-4 shrink-0 text-slate-400 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600">Yes, please. Use the form above or email us — feature ideas get read, and many of the small improvements in our apps started as user suggestions.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-slate-950 text-slate-400">
+  <div class="mx-auto max-w-7xl px-6 py-14">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+
+      <div>
+        <a href="index.html" class="flex items-center gap-3">
+          <span class="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-500 text-base font-extrabold text-white">M</span>
+          <span class="leading-tight">
+            <span class="block text-[13px] font-extrabold tracking-[0.14em] text-white">MONEVER</span>
+            <span class="block text-[10px] font-semibold tracking-[0.22em] text-slate-500">ENTERPRISES</span>
+          </span>
+        </a>
+        <p class="mt-4 max-w-xs text-sm leading-relaxed">
+          An independent studio building Android applications with a focus on speed, simplicity and privacy.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-slate-500">Company</h3>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="index.html" class="transition hover:text-white">Home</a></li>
+          <li><a href="about.html" class="transition hover:text-white">About</a></li>
+          <li><a href="contact.html" class="transition hover:text-white">Contact</a></li>
+          <li><a href="privacy.html" class="transition hover:text-white">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-slate-500">Service providers</h3>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">Google Play Services</a></li>
+          <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">Facebook (Meta)</a></li>
+          <li><a href="https://onesignal.com/privacy_policy" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">OneSignal</a></li>
+          <li><a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">AppLovin</a></li>
+          <li><a href="https://www.pangleglobal.com/privacy/enduser-en" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">Pangle</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-slate-500">Contact us</h3>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="mailto:moneverenterprises8@gmail.com" class="break-all transition hover:text-white">moneverenterprises8@gmail.com</a></li>
+          <li><a href="tel:+254777433537" class="transition hover:text-white">+254 777 433 537</a></li>
+          <li>Kenya</li>
+        </ul>
+        <a href="contact.html" class="mt-5 inline-flex items-center gap-2 rounded-lg bg-white/10 px-4 py-2 text-xs font-semibold text-white transition hover:bg-white/15">
+          Contact page
+          <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs sm:flex-row sm:items-center">
+      <p>&copy; <span id="year">2025</span> MONEVER ENTERPRISES. All rights reserved.</p>
+      <p class="flex flex-wrap gap-x-4 gap-y-1">
+        <a href="privacy.html" class="transition hover:text-white">Privacy Policy</a>
+        <a href="contact.html" class="transition hover:text-white">Contact</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* Sticky nav shadow */
+  var nav = document.getElementById('nav');
+  function onScrollNav(){ nav.classList.toggle('nav-scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScrollNav, { passive:true });
+  onScrollNav();
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', function(){
+    var open = menuBtn.getAttribute('aria-expanded') === 'true';
+    menuBtn.setAttribute('aria-expanded', String(!open));
+    mobileMenu.classList.toggle('hidden', open);
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menuBtn.setAttribute('aria-expanded','false');
+      mobileMenu.classList.add('hidden');
+    });
+  });
+
+  /* Form → opens a pre-filled email draft to the real address */
+  var form = document.getElementById('contactForm');
+  var success = document.getElementById('formSuccess');
+  var resetBtn = document.getElementById('resetForm');
+  var TO = 'moneverenterprises8@gmail.com';
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var topic = document.getElementById('topic').value;
+    var message = document.getElementById('message').value.trim();
+
+    var subject = encodeURIComponent('[' + topic + '] Message from ' + name);
+    var body = encodeURIComponent(message + '\n\n---\nFrom: ' + name + '\nEmail: ' + email);
+
+    window.location.href = 'mailto:' + TO + '?subject=' + subject + '&body=' + body;
+
+    form.classList.add('hidden');
+    success.classList.remove('hidden');
+    success.scrollIntoView({ behavior:'smooth', block:'center' });
+  });
+
+  resetBtn.addEventListener('click', function(){
+    form.reset();
+    form.classList.remove('hidden');
+    success.classList.add('hidden');
+    document.getElementById('name').focus();
+  });
+
+  /* Reveal on scroll */
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+</script>
+
+</body>
+</html>
